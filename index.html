@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>프루티블름 FRUITTY BLOOM — 귀한 자리에 올리는 과일, 포장에서 완성되는 품격</title>
+<meta name="description" content="부산 부전동 프루티블름. 오동나무함·자개박스·플랩박스로 완성하는 상견례·예단·이바지 선물. 생화 과일바구니, 기업·단체 답례품, 과일 창업 클래스. 100% 예약제, 부전역 7번 출구 173m.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="프루티블름 FRUITTY BLOOM">
+<meta property="og:description" content="귀한 자리에 올리는 과일, 포장에서 완성되는 품격. 오동나무함 · 자개박스 · 보자기 포장.">
+<meta property="og:type" content="website">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3EFB%3C/text%3E%3C/svg%3E">
+<style>
+/* ---------- FONTS ---------- */
+@font-face{
+  font-family:'Pretendard Variable';
+  src:url('assets/fonts/PretendardVariable.woff2') format('woff2-variations');
+  font-weight:45 920; font-style:normal; font-display:swap;
+}
+@font-face{font-family:'Cormorant';src:url('assets/fonts/Cormorant-300.woff2') format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant';src:url('assets/fonts/Cormorant-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant';src:url('assets/fonts/Cormorant-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant';src:url('assets/fonts/Cormorant-400i.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+
+/* ---------- TOKENS ---------- */
+:root{
+  --ink:#111111;
+  --ink-2:#2a2a2a;
+  --gray:#6d6862;
+  --gray-2:#9b958b;
+  --line:#e3ddd2;
+  --line-strong:#cdc5b6;
+  --gold:#a68a64;
+  --paper:#ffffff;
+  --ivory:#f7f5f0;
+  --warm:#efe9df;
+  --serif:'Cormorant', 'Noto Serif KR', Georgia, serif;
+  --sans:'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  --pad:clamp(20px, 5.2vw, 88px);
+  --maxw:1440px;
+  --sec:clamp(84px, 10vw, 158px);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:var(--sans);
+  font-weight:400; font-size:16px; line-height:1.75;
+  letter-spacing:-0.012em;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  padding-bottom:calc(96px + env(safe-area-inset-bottom, 0px));
+}
+img{display:block; max-width:100%; height:auto}
+a{color:inherit; text-decoration:none}
+button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
+::selection{background:#111; color:#fff}
+:focus-visible{outline:1px solid currentColor; outline-offset:4px}
+
+.shell{width:100%; max-width:var(--maxw); margin-inline:auto; padding-inline:var(--pad)}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- TYPE ---------- */
+.eyebrow{
+  display:flex; align-items:center; gap:14px;
+  margin:0;
+  font-size:10.5px; letter-spacing:.3em; text-transform:uppercase; color:var(--gray-2);
+  font-weight:500; line-height:1.2;
+}
+.eyebrow .no{font-family:var(--serif); font-size:13px; letter-spacing:.1em; color:var(--gold)}
+.eyebrow .line{width:clamp(28px,4vw,64px); height:1px; background:var(--line-strong); flex:none}
+.eyebrow.on-dark{color:rgba(255,255,255,.5)}
+.eyebrow.on-dark .line{background:rgba(255,255,255,.24)}
+.h2{
+  margin:24px 0 0;
+  font-size:clamp(29px, 3.6vw, 48px);
+  line-height:1.32; letter-spacing:-0.045em; font-weight:400;
+}
+.h2 em{font-family:var(--serif); font-style:italic; font-weight:400; letter-spacing:0}
+.lead{color:var(--gray); font-size:clamp(13.8px,1.08vw,15px); line-height:1.95; letter-spacing:-0.005em}
+.section{padding-block:var(--sec)}
+.section-head{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.9fr); gap:clamp(26px,5vw,90px); align-items:end}
+.section-head .lead{padding-bottom:6px; margin:0}
+
+/* ---------- BUTTONS ---------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:12px;
+  height:56px; padding:0 30px;
+  font-size:13px; font-weight:500; letter-spacing:.01em;
+  border:1px solid var(--ink);
+  transition:background .4s var(--ease), color .4s var(--ease), border-color .4s var(--ease);
+  white-space:nowrap;
+}
+.btn .arrow{font-size:12px; transition:transform .4s var(--ease)}
+.btn:hover .arrow{transform:translateX(4px)}
+.btn-solid{background:var(--ink); color:#fff}
+.btn-solid:hover{background:#fff; color:var(--ink)}
+.btn-ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+.btn-ghost:hover{background:var(--ink); color:#fff; border-color:var(--ink)}
+.btn-light{background:#fff; color:var(--ink); border-color:#fff}
+.btn-light:hover{background:transparent; color:#fff}
+.btn-outline-light{background:transparent; color:#fff; border-color:rgba(255,255,255,.42)}
+.btn-outline-light:hover{background:#fff; color:var(--ink); border-color:#fff}
+
+/* ---------- HEADER ---------- */
+.site-header{
+  position:fixed; inset:0 0 auto; z-index:80;
+  display:flex; align-items:center; gap:clamp(18px,2.6vw,40px);
+  height:88px; padding-inline:var(--pad);
+  --fg:#fff; --fg-dim:rgba(255,255,255,.82); --bd:rgba(255,255,255,.55);
+  transition:background .5s var(--ease), height .4s var(--ease), border-color .5s var(--ease);
+}
+.site-header.is-stuck{
+  --fg:var(--ink); --fg-dim:var(--gray); --bd:var(--line-strong);
+  background:rgba(255,255,255,.96);
+  -webkit-backdrop-filter:saturate(180%) blur(14px);
+  backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--line);
+  height:72px;
+}
+.brand{display:flex; flex-direction:column; line-height:1; margin-right:auto; color:var(--fg); transition:color .4s var(--ease)}
+.brand .wordmark{font-size:13.5px; font-weight:600; letter-spacing:.36em; white-space:nowrap}
+.nav{display:flex; align-items:center; gap:clamp(13px,1.7vw,28px)}
+.nav a{
+  position:relative; font-size:12px; letter-spacing:-0.015em; color:var(--fg-dim);
+  padding:8px 0; white-space:nowrap; transition:color .3s var(--ease);
+}
+.nav a::after{
+  content:''; position:absolute; left:0; right:0; bottom:2px; height:1px;
+  background:currentColor; transform:scaleX(0); transform-origin:left;
+  transition:transform .45s var(--ease);
+}
+.nav a:hover{color:var(--fg)}
+.nav a:hover::after{transform:scaleX(1)}
+.header-cta{
+  display:inline-flex; align-items:center; gap:9px;
+  height:42px; padding:0 22px; border:1px solid #fff; background:#fff; color:var(--ink);
+  font-size:12px; letter-spacing:.02em; white-space:nowrap;
+  transition:background .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease);
+}
+.header-cta .arrow{font-size:11px; opacity:.8}
+.site-header.is-stuck .header-cta{background:var(--ink); color:#fff; border-color:var(--ink)}
+.header-cta:hover{background:#e9e3d8; border-color:#e9e3d8; color:var(--ink)}
+.site-header.is-stuck .header-cta:hover{background:#2b2b2b; border-color:#2b2b2b; color:#fff}
+.nav-toggle{display:none; width:44px; height:44px; align-items:center; justify-content:center; flex-direction:column; gap:6px; margin-left:4px; color:var(--fg)}
+.nav-toggle span{display:block; width:22px; height:1px; background:currentColor; transition:transform .35s var(--ease), opacity .3s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(3.5px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){transform:translateY(-3.5px) rotate(-45deg)}
+
+/* ---------- MOBILE MENU ---------- */
+.mobile-menu{
+  position:fixed; inset:0; z-index:70; background:#fff; color:var(--ink);
+  padding:104px var(--pad) calc(40px + env(safe-area-inset-bottom, 0px));
+  display:flex; flex-direction:column;
+  opacity:0; visibility:hidden; transform:translateY(-8px);
+  transition:opacity .4s var(--ease), transform .4s var(--ease), visibility .4s;
+}
+.mobile-menu.is-open{opacity:1; visibility:visible; transform:none}
+.mobile-menu nav{display:flex; flex-direction:column; border-top:1px solid var(--ink)}
+.mobile-menu nav a{
+  display:flex; align-items:baseline; gap:16px;
+  padding:19px 2px; border-bottom:1px solid var(--line);
+  font-size:20px; font-weight:400; letter-spacing:-.03em;
+}
+.mobile-menu nav a .n{font-family:var(--serif); font-size:11px; color:var(--gold); letter-spacing:.1em; width:22px; flex:none}
+.mobile-menu .mm-foot{margin-top:auto; padding-top:30px; display:flex; flex-direction:column; gap:5px; color:var(--gray); font-size:12.5px; line-height:1.8}
+.mobile-menu .mm-foot .mm-cta{display:inline-flex; align-items:center; gap:8px; margin-top:14px; height:48px; padding:0 20px; background:var(--ink); color:#fff; font-size:12.5px; width:max-content}
+
+/* ---------- HERO ---------- */
+.hero{position:relative; height:min(100svh, 940px); min-height:620px; overflow:hidden; background:#141414; color:#fff}
+.hero-media{position:absolute; inset:0}
+.hero-media img{width:100%; height:100%; object-fit:cover; object-position:58% 42%}
+.hero::after{
+  content:''; position:absolute; inset:0; pointer-events:none;
+  background:
+    linear-gradient(180deg, rgba(14,11,8,.46) 0%, rgba(14,11,8,.2) 24%, rgba(14,11,8,.22) 48%, rgba(10,8,6,.7) 80%, rgba(8,6,4,.88) 100%),
+    linear-gradient(100deg, rgba(12,9,6,.52) 0%, rgba(12,9,6,.3) 26%, rgba(12,9,6,.1) 50%, rgba(12,9,6,.01) 70%, rgba(12,9,6,0) 84%),
+    radial-gradient(105% 58% at 0% 72%, rgba(10,8,6,.46) 0%, rgba(10,8,6,.26) 45%, rgba(10,8,6,.04) 78%, rgba(10,8,6,0) 100%);
+}
+.hero-inner{
+  position:relative; z-index:2; height:100%;
+  max-width:var(--maxw); margin-inline:auto;
+  padding:120px var(--pad) 0;
+  display:flex; flex-direction:column; justify-content:flex-end;
+}
+.hero-copy{max-width:820px; padding-bottom:clamp(34px,5vw,64px)}
+.hero-kicker{
+  display:flex; align-items:center; gap:14px; margin:0 0 clamp(18px,2.4vw,30px);
+  font-family:var(--serif); font-style:italic; font-size:clamp(14px,1.3vw,18px);
+  letter-spacing:.04em; color:rgba(255,255,255,.92);
+  text-shadow:0 1px 16px rgba(0,0,0,.35);
+}
+.hero-kicker::before{content:''; width:36px; height:1px; background:var(--gold); flex:none}
+.hero-title{
+  margin:0; font-size:clamp(30px, 4.4vw, 62px); line-height:1.32;
+  letter-spacing:-.05em; font-weight:300;
+}
+.hero-title strong{font-weight:500}
+.hero-sub{
+  margin:clamp(20px,2.4vw,30px) 0 0; max-width:44ch;
+  color:rgba(255,255,255,.9); font-size:clamp(13.5px,1.05vw,15px); line-height:2; font-weight:300;
+  text-shadow:0 1px 3px rgba(0,0,0,.42), 0 2px 22px rgba(0,0,0,.45);
+}
+.hero-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:clamp(28px,3.2vw,44px)}
+.hero-actions .btn{min-width:186px}
+.hero-facts{
+  display:grid; grid-template-columns:repeat(3, minmax(0,1fr));
+  gap:clamp(14px,3vw,40px);
+  margin:0; padding:22px 0 clamp(26px,3vw,40px);
+  border-top:1px solid rgba(255,255,255,.22);
+}
+.hero-facts dt{font-family:var(--serif); font-size:10px; letter-spacing:.24em; text-transform:uppercase; color:rgba(255,255,255,.5); margin:0}
+.hero-facts dd{margin:7px 0 0; font-size:12px; letter-spacing:-.005em; color:rgba(255,255,255,.9)}
+
+/* ---------- MARQUEE ---------- */
+.marquee{border-bottom:1px solid var(--line); background:var(--ivory); overflow:hidden}
+.marquee-track{display:flex; width:max-content; align-items:center; animation:marq 52s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{
+  display:inline-flex; align-items:center; gap:clamp(18px,2.6vw,38px);
+  padding:14px clamp(9px,1.4vw,20px);
+  font-family:var(--serif); font-size:12px; letter-spacing:.3em; text-transform:uppercase; color:var(--gray);
+  white-space:nowrap;
+}
+.marquee-track span::after{content:''; width:3px; height:3px; border-radius:50%; background:var(--gold); opacity:.6}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- ABOUT ---------- */
+.about{background:var(--paper)}
+.about-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(40px,6vw,110px); align-items:center}
+.about-en{font-family:var(--serif); font-style:italic; font-size:clamp(17px,1.6vw,21px); color:var(--gold); margin:14px 0 0; letter-spacing:.02em}
+.about-body{margin-top:clamp(26px,3vw,40px)}
+.about-body p{margin:0 0 16px; color:var(--gray); font-size:14px; line-height:2.05}
+.about-body p:last-child{margin-bottom:0}
+.about-body b{color:var(--ink); font-weight:500}
+.facts{list-style:none; margin:clamp(30px,3.4vw,44px) 0 0; padding:0; border-top:1px solid var(--line)}
+.facts li{display:flex; justify-content:space-between; align-items:baseline; gap:18px; padding:13px 0; border-bottom:1px solid var(--line); font-size:12.5px}
+.facts .k{font-family:var(--serif); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--gray-2)}
+.facts .v{color:var(--ink); text-align:right}
+.about-media{display:grid; grid-template-columns:1fr 1fr; gap:clamp(10px,1.4vw,18px); align-items:start}
+.about-media figure{margin:0; overflow:hidden; background:var(--warm)}
+.about-media figure:first-child{grid-column:1/-1}
+.about-media figure:nth-child(2){margin-top:clamp(14px,3vw,40px)}
+.about-media img{width:100%; height:100%; object-fit:cover; transition:transform 1.1s var(--ease)}
+.about-media figure:first-child img{aspect-ratio:5/6}
+.about-media figure:nth-child(2) img,.about-media figure:nth-child(3) img{aspect-ratio:1/1}
+.about-media figure:hover img{transform:scale(1.035)}
+
+/* ---------- GUIDE ---------- */
+.guide{background:var(--paper); border-top:1px solid var(--line)}
+.steps{
+  list-style:none; margin:clamp(46px,5vw,76px) 0 0; padding:0;
+  display:grid; grid-template-columns:repeat(4, minmax(0,1fr));
+  border-top:1px solid var(--ink);
+}
+.steps li{padding:26px clamp(16px,2vw,28px) 30px 0; border-bottom:1px solid var(--line)}
+.steps li + li{border-left:1px solid var(--line); padding-left:clamp(16px,2vw,28px)}
+.steps .n{font-family:var(--serif); font-size:12px; letter-spacing:.14em; color:var(--gold)}
+.steps h3{margin:16px 0 0; font-size:14.5px; font-weight:600; letter-spacing:-.02em}
+.steps p{margin:9px 0 0; font-size:12.3px; line-height:1.85; color:var(--gray)}
+.guide-note{
+  display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:1px;
+  margin-top:clamp(30px,3.4vw,44px);
+  background:var(--line); border:1px solid var(--line);
+}
+.guide-note div{background:var(--ivory); padding:22px clamp(18px,2vw,26px)}
+.guide-note .k{display:block; font-family:var(--serif); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--gold); margin-bottom:8px}
+.guide-note p{margin:0; font-size:12.3px; line-height:1.85; color:var(--gray)}
+
+/* ---------- MENU ---------- */
+.menu{background:var(--ivory); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.menu-head{display:flex; justify-content:space-between; align-items:flex-end; gap:clamp(24px,4vw,60px); flex-wrap:wrap}
+.menu-lead{margin:0; max-width:40ch; color:var(--gray); font-size:13.5px; line-height:1.95; transition:opacity .3s var(--ease)}
+.tabs{
+  display:flex; gap:6px; flex-wrap:wrap;
+  margin-top:clamp(32px,3.8vw,50px); padding-top:24px; border-top:1px solid var(--line-strong);
+}
+.tab{
+  flex:none; white-space:nowrap;
+  height:44px; padding:0 clamp(15px,1.6vw,22px);
+  border:1px solid var(--line-strong); background:transparent; color:var(--gray);
+  font-size:12.3px; letter-spacing:-.01em;
+  transition:background .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease);
+}
+.tab:hover{color:var(--ink); border-color:var(--ink)}
+.tab[aria-pressed="true"]{background:var(--ink); border-color:var(--ink); color:#fff}
+.tab .cnt{font-family:var(--serif); font-size:10.5px; margin-left:7px; opacity:.55}
+.grid{
+  display:grid; grid-template-columns:repeat(4, minmax(0,1fr));
+  gap:clamp(32px,3.6vw,56px) clamp(16px,1.8vw,26px);
+  margin-top:clamp(34px,4vw,52px);
+}
+.card{display:flex; flex-direction:column; transition:opacity .45s var(--ease), transform .45s var(--ease)}
+.card.row-start{grid-column-start:1}
+.card.is-hidden{display:none}
+.card-media{position:relative; overflow:hidden; background:var(--warm); aspect-ratio:4/5}
+.card-media img{width:100%; height:100%; object-fit:cover; transition:transform 1.1s var(--ease)}
+.card:hover .card-media img{transform:scale(1.035)}
+.card-tag{
+  position:absolute; top:14px; left:14px; z-index:2;
+  background:#fff; color:var(--ink); padding:5px 10px;
+  font-size:9.5px; letter-spacing:.16em; text-transform:uppercase;
+}
+.card-tag.is-dark{background:var(--ink); color:#fff}
+.card-body{padding-top:18px; display:flex; flex-direction:column}
+.card-kicker{margin:0; font-family:var(--serif); font-style:italic; font-size:12.5px; color:var(--gold); letter-spacing:.02em}
+.card-body h3{margin:7px 0 0; font-size:16px; font-weight:500; letter-spacing:-.03em; line-height:1.45}
+.card-desc{margin:9px 0 0; font-size:12.3px; line-height:1.85; color:var(--gray)}
+.card-price{margin:13px 0 0; font-size:15px; font-weight:600; letter-spacing:-.01em}
+.card-price .won{font-size:11px; font-weight:400; color:var(--gray-2); margin-left:2px}
+.card-price .from{font-size:11px; font-weight:400; color:var(--gray-2); margin-right:6px}
+.card-meta{margin:5px 0 0; font-size:11px; color:var(--gray-2); letter-spacing:.01em}
+
+/* typographic plate for boxes awaiting photos */
+.card-box .box-media{
+  position:relative; aspect-ratio:4/5; background:var(--warm);
+  display:flex; align-items:center; justify-content:center;
+  border:1px solid #e6e0d4; padding:44px 26px; text-align:center;
+  transition:background .5s var(--ease);
+}
+.card-box:hover .box-media{background:#ece6da}
+.card-box .box-media::before{content:''; position:absolute; inset:12px; border:1px solid #ddd4c4; pointer-events:none}
+.box-media .bx-no{position:absolute; top:26px; left:28px; font-family:var(--serif); font-size:11px; letter-spacing:.2em; color:var(--gold)}
+.box-media .bx-tag{position:absolute; top:27px; right:28px; font-size:8.5px; letter-spacing:.18em; text-transform:uppercase; color:#b0a794}
+.box-media .bx-mid{display:flex; flex-direction:column; gap:9px}
+.box-media .bx-ko{font-size:clamp(15px,1.25vw,16.5px); font-weight:500; letter-spacing:-.03em; color:var(--ink); line-height:1.5}
+.box-media .bx-en{font-family:var(--serif); font-style:italic; font-size:15px; color:var(--gold); letter-spacing:.02em}
+.box-media .bx-bot{position:absolute; left:28px; right:28px; bottom:26px; display:flex; flex-direction:column; gap:5px}
+.box-media .bx-size{font-size:10px; letter-spacing:.02em; color:#a29b8d; line-height:1.5}
+.box-media .bx-price{font-size:14px; font-weight:600; letter-spacing:-.01em; color:var(--ink)}
+
+/* wide cards */
+.card-wide{grid-column:1 / -1; background:#fff; border:1px solid var(--line); display:grid; gap:clamp(22px,4vw,60px); padding:clamp(24px,3vw,44px)}
+.card-wrap{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); align-items:start}
+.card-wrap .card-kicker{font-size:13px}
+.card-wrap h3{margin:8px 0 0; font-size:clamp(19px,1.7vw,23px); font-weight:500; letter-spacing:-.035em}
+.card-wrap p{margin:14px 0 0; font-size:12.5px; line-height:1.95; color:var(--gray)}
+.wrap-rows{list-style:none; margin:0; padding:0; border-top:1px solid var(--ink)}
+.wrap-rows li{
+  display:grid; grid-template-columns:minmax(0,1fr) auto; gap:14px; align-items:baseline;
+  padding:11px 2px; border-bottom:1px solid var(--line); font-size:12.8px;
+}
+.wrap-rows .p{font-size:12.8px; font-weight:500; white-space:nowrap; letter-spacing:-.01em}
+.wrap-rows .note{color:var(--gray-2); font-size:10.5px; margin-left:6px}
+.wrap-rows .free{color:var(--gold); font-weight:500}
+
+/* corporate note card */
+.card-corp{
+  grid-column:1 / -1; background:var(--ink); color:#fff;
+  padding:clamp(28px,3.4vw,46px);
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(24px,4vw,60px); align-items:center;
+}
+.card-corp .k{display:block; font-family:var(--serif); font-style:italic; font-size:13px; color:var(--gold); letter-spacing:.03em}
+.card-corp h3{margin:10px 0 0; font-size:clamp(19px,1.8vw,24px); font-weight:400; letter-spacing:-.035em}
+.card-corp p{margin:12px 0 0; font-size:12.5px; line-height:1.95; color:rgba(255,255,255,.62)}
+.corp-list{list-style:none; margin:0; padding:0; border-top:1px solid rgba(255,255,255,.22)}
+.corp-list li{display:flex; justify-content:space-between; gap:16px; padding:11px 0; border-bottom:1px solid rgba(255,255,255,.14); font-size:12.3px; color:rgba(255,255,255,.82)}
+.corp-list .k2{font-family:var(--serif); font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:rgba(255,255,255,.45)}
+.card-corp .btn{margin-top:22px; height:50px}
+
+.menu-foot{
+  display:flex; justify-content:space-between; align-items:flex-start; gap:24px; flex-wrap:wrap;
+  margin-top:clamp(38px,4vw,58px); padding-top:22px; border-top:1px solid var(--line-strong);
+}
+.menu-foot p{margin:0; max-width:72ch; font-size:11.8px; line-height:1.95; color:var(--gray-2)}
+.menu-foot .links{display:flex; gap:20px; flex-wrap:wrap}
+.menu-foot .links a{font-size:12px; color:var(--ink); border-bottom:1px solid var(--line-strong); padding-bottom:2px; white-space:nowrap}
+.menu-foot .links a:hover{border-color:var(--ink)}
+
+/* ---------- BAND ---------- */
+.band{background:var(--ink); color:#fff; padding-block:clamp(60px,7vw,104px)}
+.band-inner{display:flex; align-items:flex-end; justify-content:space-between; gap:clamp(30px,5vw,70px); flex-wrap:wrap}
+.band h2{margin:22px 0 0; font-size:clamp(24px,3vw,40px); line-height:1.42; letter-spacing:-.04em; font-weight:300}
+.band h2 strong{font-weight:500}
+.band p{margin:16px 0 0; max-width:46ch; color:rgba(255,255,255,.6); font-size:13px; line-height:1.95}
+.band-actions{display:flex; gap:10px; flex-wrap:wrap}
+.band .btn{min-width:186px}
+
+/* ---------- CLASS ---------- */
+.class{background:var(--paper)}
+.class-grid{display:grid; grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr); gap:clamp(36px,6vw,100px); align-items:start}
+.class-photo{margin:0; position:relative; overflow:hidden; background:var(--warm)}
+.class-photo img{width:100%; height:100%; object-fit:cover; aspect-ratio:4/5}
+.class-photo figcaption{
+  position:absolute; left:0; right:0; bottom:0; padding:16px 20px;
+  display:flex; justify-content:space-between; gap:12px;
+  background:linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.62));
+  color:#fff; font-family:var(--serif); font-style:italic; font-size:12px; letter-spacing:.03em;
+}
+.class-kicker{font-family:var(--serif); font-style:italic; font-size:clamp(17px,1.6vw,21px); color:var(--gold); margin:14px 0 0; letter-spacing:.02em}
+.class-lead{margin:clamp(22px,2.6vw,32px) 0 0; color:var(--gray); font-size:14px; line-height:2.05; max-width:52ch}
+.curriculum{
+  list-style:none; margin:clamp(32px,3.8vw,48px) 0 0; padding:0;
+  display:grid; grid-template-columns:1fr 1fr; gap:1px;
+  background:var(--line); border:1px solid var(--line);
+}
+.curriculum li{background:#fff; padding:clamp(20px,2.2vw,28px)}
+.curriculum .n{font-family:var(--serif); font-size:12px; letter-spacing:.16em; color:var(--gold)}
+.curriculum h3{margin:12px 0 0; font-size:13.8px; font-weight:600; letter-spacing:-.025em; line-height:1.55}
+.curriculum p{margin:8px 0 0; font-size:11.8px; line-height:1.85; color:var(--gray)}
+.class-actions{display:flex; align-items:center; gap:18px; flex-wrap:wrap; margin-top:clamp(28px,3.4vw,40px)}
+.class-note{margin:0; font-size:11.8px; color:var(--gray-2); line-height:1.8}
+.class-actions .btn{min-width:210px}
+
+/* ---------- VISIT ---------- */
+.visit{background:var(--ivory); border-top:1px solid var(--line)}
+.visit-grid{display:grid; grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr); gap:clamp(30px,5vw,80px); margin-top:clamp(40px,5vw,64px); align-items:start}
+.visit-card{border:1px solid var(--line-strong); background:#fff; padding:clamp(26px,3vw,42px)}
+.visit-card .k{display:block; font-family:var(--serif); font-style:italic; font-size:13px; color:var(--gold); letter-spacing:.03em}
+.visit-card .addr{margin:14px 0 0; font-size:clamp(16px,1.5vw,20px); line-height:1.7; letter-spacing:-.03em; font-weight:500}
+.visit-card .dir{margin:12px 0 0; font-size:12.5px; color:var(--gray); line-height:1.9}
+.visit-card .visit-actions{display:flex; gap:8px; flex-wrap:wrap; margin-top:24px}
+.visit-card .btn{height:48px; padding:0 20px; font-size:12px; min-width:0}
+.store{margin:0; border-top:1px solid var(--ink)}
+.store div{display:grid; grid-template-columns:110px minmax(0,1fr); gap:18px; padding:15px 0; border-bottom:1px solid var(--line)}
+.store dt{font-family:var(--serif); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--gray-2); padding-top:3px}
+.store dd{margin:0; font-size:13px; line-height:1.85; letter-spacing:-.008em}
+.store dd .sub{display:block; font-size:11.8px; color:var(--gray); margin-top:3px}
+.store dd a{border-bottom:1px solid var(--line-strong)}
+.store dd a:hover{border-color:var(--ink)}
+
+/* ---------- FOOTER ---------- */
+.footer{background:var(--paper); padding-top:clamp(56px,6vw,90px)}
+.channels{display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--ink)}
+.channels a{
+  display:flex; flex-direction:column; gap:8px;
+  padding:24px 4px 28px; border-bottom:1px solid var(--line);
+  transition:background .4s var(--ease), padding-left .4s var(--ease);
+}
+.channels a + a{border-left:1px solid var(--line); padding-left:clamp(14px,1.6vw,22px)}
+.channels a:hover{background:var(--ivory); padding-left:clamp(18px,2.1vw,28px)}
+.channels .ch-k{font-family:var(--serif); font-size:10px; letter-spacing:.22em; text-transform:uppercase; color:var(--gold)}
+.channels .ch-v{font-size:13.2px; letter-spacing:-.01em}
+.channels .ch-v small{display:block; font-size:11.3px; color:var(--gray-2); margin-top:3px; letter-spacing:.01em}
+.foot-bottom{display:flex; justify-content:space-between; align-items:flex-start; gap:28px; flex-wrap:wrap; padding-block:clamp(36px,4.2vw,56px) clamp(28px,3.2vw,42px)}
+.foot-brand .wordmark{font-size:14px; letter-spacing:.36em; font-weight:600}
+.foot-brand p{margin:14px 0 0; font-size:11.3px; line-height:1.95; color:var(--gray-2); max-width:54ch}
+.foot-meta{display:flex; flex-direction:column; gap:6px; font-size:11.3px; color:var(--gray-2); text-align:right}
+.foot-meta .copy{margin-top:10px; letter-spacing:.1em; text-transform:uppercase; font-size:9.5px}
+.to-top{display:inline-flex; align-items:center; gap:8px; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--ink); border-bottom:1px solid var(--line-strong); padding-bottom:2px; margin-top:14px; width:max-content; align-self:flex-end}
+
+/* ---------- QUICK ACTION BAR (fixed) ---------- */
+.quickbar{
+  position:fixed; z-index:95; left:0; right:0; bottom:0;
+  display:grid; grid-template-columns:1fr 1fr; gap:8px;
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+  background:rgba(255,255,255,.95);
+  -webkit-backdrop-filter:saturate(180%) blur(14px);
+  backdrop-filter:saturate(180%) blur(14px);
+  border-top:1px solid var(--line-strong);
+  opacity:0; visibility:hidden; transform:translateY(110%);
+  transition:opacity .4s var(--ease), transform .5s var(--ease), visibility .5s;
+}
+/* 첫 화면(히어로)을 가리지 않도록 스크롤한 뒤에 나타난다 */
+.quickbar.is-on{opacity:1; visibility:visible; transform:none}
+body.menu-open .quickbar{opacity:0; visibility:hidden; transform:translateY(14px)}
+/* 메뉴가 열렸을 때는 하얀 전체 화면 위에서 헤더 글자가 검정으로 */
+body.menu-open .site-header{
+  --fg:var(--ink); --fg-dim:var(--gray); --bd:var(--line-strong);
+  background:transparent; border-bottom-color:transparent;
+}
+.qbtn{
+  display:flex; flex-direction:column; justify-content:center; gap:3px;
+  min-height:52px; padding:8px 15px 8px 14px;
+  border:1px solid var(--ink);
+  transition:background .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease);
+}
+.qbtn .k{font-family:var(--serif); font-size:9px; line-height:1; letter-spacing:.2em; text-transform:uppercase; opacity:.55}
+.qbtn .v{display:flex; align-items:center; justify-content:space-between; gap:10px; font-size:13px; font-weight:500; letter-spacing:-.015em; line-height:1.25; white-space:nowrap}
+.qbtn .v .arrow{font-size:10.5px; opacity:.65; line-height:1}
+.qbtn .lbl-d{display:none}
+.qbtn-solid{background:var(--ink); color:#fff; border-color:var(--ink)}
+.qbtn-solid:hover{background:#2b2b2b; border-color:#2b2b2b}
+.qbtn-ghost{background:transparent; color:var(--ink)}
+.qbtn-ghost:hover{background:var(--soft, #f4f1ea)}
+.qbtn:focus-visible{outline:1px solid var(--ink); outline-offset:2px}
+
+/* ---------- REVEAL ---------- */
+html.js .reveal{opacity:0; transform:translateY(18px); transition:opacity .9s var(--ease), transform .9s var(--ease)}
+html.js .reveal.is-in{opacity:1; transform:none}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:1180px){
+  .nav{display:none}
+  .nav-toggle{display:inline-flex}
+  .header-cta{display:none}
+  .site-header{height:72px}
+}
+@media (max-width:1100px){
+  .grid{grid-template-columns:repeat(3, minmax(0,1fr))}
+  .channels{grid-template-columns:repeat(2,1fr)}
+  .channels a:nth-child(3){border-left:0}
+  .channels a:nth-child(n+3){border-top:0}
+}
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(2, minmax(0,1fr))}
+}
+@media (max-width:960px){
+  .hero{height:min(94svh, 820px); min-height:560px}
+  .hero-media img{object-position:70% 50%}
+  .hero::after{
+    background:
+      linear-gradient(180deg, rgba(14,11,8,.44) 0%, rgba(14,11,8,.16) 16%, rgba(14,11,8,.32) 40%, rgba(14,11,8,.62) 62%, rgba(8,6,4,.9) 100%),
+      linear-gradient(92deg, rgba(14,11,8,.58) 0%, rgba(14,11,8,.36) 56%, rgba(14,11,8,.08) 100%),
+      radial-gradient(85% 38% at 0% 0%, rgba(10,8,6,.5) 0%, rgba(10,8,6,.22) 45%, rgba(10,8,6,0) 78%);
+  }
+  .hero-sub, .hero-facts dd{text-shadow:0 1px 3px rgba(0,0,0,.42), 0 2px 18px rgba(0,0,0,.45)}
+  .hero-inner{padding-top:104px}
+  .hero-title{font-size:clamp(27px, 6.6vw, 42px)}
+  .hero-sub{max-width:34ch}
+  .section-head{grid-template-columns:1fr; align-items:start}
+  .about-grid,.class-grid,.visit-grid{grid-template-columns:1fr}
+  .about-media{order:-1}
+  .steps{grid-template-columns:1fr 1fr}
+  .steps li{padding:22px 18px 24px 0}
+  .steps li + li{border-left:0; padding-left:0}
+  .steps li:nth-child(even){border-left:1px solid var(--line); padding-left:20px}
+  .guide-note{grid-template-columns:1fr}
+  .card-wrap,.card-corp{grid-template-columns:1fr}
+  .class-photo{order:-1}
+  .class-photo img{aspect-ratio:16/11}
+  .foot-meta{text-align:left}
+  .to-top{align-self:flex-start}
+  .store div{grid-template-columns:92px minmax(0,1fr); gap:14px}
+}
+@media (max-width:640px){
+  .grid{grid-template-columns:1fr; gap:38px}
+  .btn{height:52px; padding:0 22px; font-size:12.5px}
+  .hero-actions{gap:8px}
+  .hero-actions .btn{flex:1 1 100%; min-width:0}
+  .hero-facts{gap:10px; padding:18px 0 22px}
+  .hero-facts dt{font-size:9px; letter-spacing:.18em}
+  .hero-facts dd{font-size:10.8px; line-height:1.6}
+  .hero-kicker{font-size:13px}
+  .steps{grid-template-columns:1fr}
+  .steps li:nth-child(even){border-left:0; padding-left:0}
+  .curriculum{grid-template-columns:1fr}
+  .tabs{gap:5px}
+  .tab{height:38px; padding:0 13px; font-size:11.3px}
+  .tab .cnt{font-size:9.5px; margin-left:5px}
+  .channels{grid-template-columns:1fr}
+  .channels a + a{border-left:0; padding-left:4px}
+  .channels a{padding:18px 4px}
+  .menu-foot{flex-direction:column}
+  .card-box .box-media{aspect-ratio:1/1; padding:36px 20px}
+  .box-media .bx-no{top:22px; left:24px}
+  .box-media .bx-tag{top:23px; right:24px}
+  .box-media .bx-bot{left:24px; right:24px; bottom:22px}
+  .box-media .bx-en{font-size:14px}
+  .class-actions .btn{width:100%; min-width:0}
+  .visit-card .btn{flex:1 1 auto}
+}
+
+/* ---------- DESKTOP: 우측 하단 컴팩트 플로팅 바 ---------- */
+@media (min-width:961px){
+  body{padding-bottom:124px}
+  .quickbar{
+    left:auto; right:clamp(20px,2.6vw,40px); bottom:clamp(20px,2.6vw,32px);
+    grid-template-columns:auto auto; gap:0;
+    padding:0; border:1px solid var(--line-strong);
+    background:#fff;
+    -webkit-backdrop-filter:none; backdrop-filter:none;
+    box-shadow:0 16px 44px rgba(17,17,17,.13);
+  }
+  .qbtn{min-height:58px; padding:10px 22px 10px 20px; border:0}
+  .qbtn + .qbtn{border-left:1px solid var(--line)}
+  .qbtn-solid{border:0}
+  .qbtn .v{justify-content:flex-start}
+  .qbtn .lbl-m{display:none}
+  .qbtn .lbl-d{display:inline}
+  .qbtn-solid:hover{background:#1c1c1c}
+}
+@media print{
+  .quickbar{display:none}
+  body{padding-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .marquee-track{animation:none}
+  html.js .reveal{opacity:1; transform:none; transition:none}
+  *{transition-duration:.01ms !important; animation-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="#top" aria-label="프루티블름 홈">
+    <span class="wordmark">FRUITTY BLOOM</span>
+  </a>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="#about">브랜드 소개</a>
+    <a href="#guide">주문 필독</a>
+    <a href="#menu" data-tab="box">프리미엄 라인</a>
+    <a href="#menu" data-tab="group">기업답례품</a>
+    <a href="#menu" data-tab="wrap">포장 서비스</a>
+    <a href="#class">과일 창업 클래스</a>
+    <a href="#visit">오시는 길</a>
+  </nav>
+  <a class="header-cta" href="https://map.naver.com/p/entry/place/1262368932" target="_blank" rel="noopener">예약하기 <span class="arrow" aria-hidden="true">↗</span></a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="메뉴 열기">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <nav aria-label="모바일 메뉴">
+    <a href="#about"><span class="n">01</span>브랜드 소개</a>
+    <a href="#guide"><span class="n">02</span>주문 필독</a>
+    <a href="#menu" data-tab="box"><span class="n">03</span>프리미엄 라인</a>
+    <a href="#menu" data-tab="group"><span class="n">04</span>기업답례품</a>
+    <a href="#menu" data-tab="wrap"><span class="n">05</span>포장 서비스</a>
+    <a href="#class"><span class="n">06</span>과일 창업 클래스</a>
+    <a href="#visit"><span class="n">07</span>오시는 길</a>
+  </nav>
+  <div class="mm-foot">
+    <span>부산광역시 부산진구 중앙대로 821</span>
+    <span>201동 B119호 · 부전역 7번 출구 173m</span>
+    <span>100% 예약제 · 24시간 유·무인 운영</span>
+    <a class="mm-cta" href="https://map.naver.com/p/entry/place/1262368932" target="_blank" rel="noopener">네이버 예약하기 ↗</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-label="프루티블름 소개">
+    <div class="hero-media">
+      <img src="assets/images/hero-main.jpg" width="1200" height="1195" alt="생화와 과일로 차린 프루티블름 프리미엄 상차림" fetchpriority="high">
+    </div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker">Fruitty Bloom · Premium Fruit &amp; Bojagi Atelier</p>
+        <h1 class="hero-title">귀한 자리에 올리는 과일,<br><strong>포장에서 완성되는 품격</strong></h1>
+        <p class="hero-sub">
+          상견례 · 예단 · 첫인사.<br>
+          그날 새벽 경매장에서 고른 과일을 보자기와 오동나무함으로 감싸 건넵니다.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="https://map.naver.com/p/entry/place/1262368932" target="_blank" rel="noopener">네이버 예약 <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-outline-light" href="https://link.inpock.co.kr/fruitty_bloom" target="_blank" rel="noopener">카카오톡 문의 <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <dl class="hero-facts">
+        <div><dt>Reservation</dt><dd>100% 예약제 · 최소 3~5일 전</dd></div>
+        <div><dt>Pick up</dt><dd>24시간 유·무인 픽업</dd></div>
+        <div><dt>Delivery</dt><dd>부산 전지역 차량 퀵</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>보자기 포장</span><span>플랩박스</span><span>오동나무함</span><span>자개박스</span><span>생화 과일바구니</span><span>상견례 · 예단</span><span>기업 답례품</span><span>과일 창업 클래스</span>
+      <span>보자기 포장</span><span>플랩박스</span><span>오동나무함</span><span>자개박스</span><span>생화 과일바구니</span><span>상견례 · 예단</span><span>기업 답례품</span><span>과일 창업 클래스</span>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="shell about-grid">
+      <div class="about-copy reveal">
+        <p class="eyebrow"><span class="no">01</span><span class="line"></span><span>Brand</span></p>
+        <h2 class="h2">포장이 곧<br>인사입니다</h2>
+        <p class="about-en">The Art of Wrapping</p>
+        <div class="about-body">
+          <p>
+            프루티블름은 부산 부전동의 작은 과일 아틀리에입니다.
+            하루 세 번 바뀌는 경매장에서 그날 가장 좋은 과일을 고르고,
+            크리스탈 보자기와 오동나무함, 자개박스에 담아 건넵니다.
+          </p>
+          <p>
+            매듭 하나, 박스의 모서리 하나까지 상대를 향한 예의라고 믿습니다.
+            그래서 저희가 가장 오래 다듬어 온 것은 과일이 아니라 <b>포장</b>입니다.
+            말로 다하지 못한 마음을 대신 전하는 자리에, 프루티블름이 함께하겠습니다.
+          </p>
+        </div>
+        <ul class="facts">
+          <li><span class="k">Reservation</span><span class="v">100% 예약제 · 최소 3~5일 전</span></li>
+          <li><span class="k">Atelier</span><span class="v">부산 부전동 · 부전역 7번 출구 173m</span></li>
+          <li><span class="k">Pick up</span><span class="v">24시간 유·무인 운영</span></li>
+        </ul>
+      </div>
+      <div class="about-media reveal">
+        <figure><img src="assets/images/basket-l.jpg" width="800" height="1066" alt="생화를 함께 담은 프리미엄 과일바구니" loading="lazy"></figure>
+        <figure><img src="assets/images/handle-wrap.jpg" width="773" height="855" alt="부직포 가방과 리본으로 포장한 프룻핸들박스" loading="lazy"></figure>
+        <figure><img src="assets/images/cake-02.jpg" width="800" height="1066" alt="리본을 묶은 투명 케이스 프룻 케이크" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GUIDE ============ -->
+  <section class="section guide" id="guide">
+    <div class="shell">
+      <div class="section-head">
+        <div class="reveal">
+          <p class="eyebrow"><span class="no">02</span><span class="line"></span><span>Order Guide</span></p>
+          <h2 class="h2">주문 전에<br>확인해 주세요</h2>
+        </div>
+        <p class="lead reveal">
+          좋은 과일은 전날 새벽에 들어옵니다. 최소 3~5일 전에 알려주시면
+          원하는 날짜와 시간에 정확히 맞춰 준비합니다. 모든 상품은 100% 예약제입니다.
+        </p>
+      </div>
+
+      <ol class="steps reveal">
+        <li>
+          <span class="n">01</span>
+          <h3>예약</h3>
+          <p>네이버 예약 또는 카카오톡. 날짜·시간·수량을 먼저 알려주시면 빠릅니다.</p>
+        </li>
+        <li>
+          <span class="n">02</span>
+          <h3>구성 · 포장</h3>
+          <p>사이즈와 보자기·노리개·리본 문구·생화 코사지 등 옵션을 고릅니다.</p>
+        </li>
+        <li>
+          <span class="n">03</span>
+          <h3>수령 방식</h3>
+          <p>매장 픽업 또는 부산 전지역 차량 퀵(착불). 거리·시간대에 따라 요금이 다릅니다.</p>
+        </li>
+        <li>
+          <span class="n">04</span>
+          <h3>픽업</h3>
+          <p>24시간 유·무인 운영. 매주 일요일은 무인픽업으로 진행됩니다.</p>
+        </li>
+      </ol>
+
+      <div class="guide-note reveal">
+        <div>
+          <span class="k">Same-day</span>
+          <p>당일·임박 주문은 카카오톡 채널로 먼저 문의해 주세요. 준비 가능 여부를 바로 확인해 드립니다.</p>
+        </div>
+        <div>
+          <span class="k">Payment</span>
+          <p>카드 · 법인카드 · 현금영수증. 문구 라벨 스티커는 무료로 넣어 드립니다.</p>
+        </div>
+        <div>
+          <span class="k">Notice</span>
+          <p>과일 구성은 당일 경매 상황에 따라 조금씩 달라집니다. 사진은 같은 구성·같은 톤의 예시입니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="section menu" id="menu">
+    <div class="shell">
+      <div class="menu-head reveal">
+        <div>
+          <p class="eyebrow"><span class="no">03</span><span class="line"></span><span>Menu &amp; Price</span></p>
+          <h2 class="h2">예약 메뉴</h2>
+        </div>
+        <p class="menu-lead" id="menuLead">모든 상품은 100% 예약제입니다. 과일 구성은 당일 경매 상황에 따라 조금씩 달라집니다.</p>
+      </div>
+
+      <div class="tabs" role="group" aria-label="메뉴 카테고리">
+        <button class="tab" aria-pressed="true" data-filter="all">전체 <span class="cnt">23</span></button>
+        <button class="tab" aria-pressed="false" data-filter="box">프리미엄·예단 <span class="cnt">6</span></button>
+        <button class="tab" aria-pressed="false" data-filter="basket">생화 바구니·케이크 <span class="cnt">13</span></button>
+        <button class="tab" aria-pressed="false" data-filter="group">기업·단체 답례품 <span class="cnt">3</span></button>
+        <button class="tab" aria-pressed="false" data-filter="wrap">포장 서비스 <span class="cnt">1</span></button>
+      </div>
+
+      <div class="grid" id="menuGrid">
+
+        <!-- 생화 바구니 · 케이크 · 박스 -->
+        <article class="card" data-cat="basket">
+          <div class="card-media"><span class="card-tag is-dark">Best</span><img src="assets/images/basket-m.jpg" width="800" height="971" alt="프리미엄 생화 과일바구니 M" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Flower Basket</p>
+            <h3>프리미엄 생화 과일바구니 M</h3>
+            <p class="card-desc">튤과 생화를 함께 담은 가장 균형 잡힌 사이즈. 첫인사·감사 선물에.</p>
+            <p class="card-price">105,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/basket-s.jpg" width="800" height="1066" alt="프리미엄 생화 과일바구니 S" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Flower Basket</p>
+            <h3>프리미엄 생화 과일바구니 S</h3>
+            <p class="card-desc">가볍게 건네는 인사에. 꽃과 과일을 작게 담았습니다.</p>
+            <p class="card-price">80,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/basket-l.jpg" width="800" height="1066" alt="프리미엄 생화 과일바구니 L" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Flower Basket</p>
+            <h3>프리미엄 생화 과일바구니 L</h3>
+            <p class="card-desc">망고·샤인머스캣을 넉넉히. 가족 단위 선물에 어울리는 구성.</p>
+            <p class="card-price">140,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/basket-xl.jpg" width="800" height="1066" alt="프리미엄 생화 과일바구니 XL" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Flower Basket</p>
+            <h3>프리미엄 생화 과일바구니 XL</h3>
+            <p class="card-desc">행사장·개업·큰 자리를 위한 최대 구성.</p>
+            <p class="card-price">170,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/handle-m.jpg" width="773" height="1031" alt="프룻핸들박스 M" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Handle Box</p>
+            <h3>프룻핸들박스 M</h3>
+            <p class="card-desc">손잡이 박스에 생화 한 송이. 들고 가기 편한 선물.</p>
+            <p class="card-price">85,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/handle-s.jpg" width="773" height="1031" alt="프룻핸들박스 S" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Handle Box</p>
+            <h3>프룻핸들박스 S</h3>
+            <p class="card-desc">작은 인사에 알맞은 핸들박스. 리본 문구 무료.</p>
+            <p class="card-price">55,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/handle-l.jpg" width="773" height="1031" alt="프룻핸들박스 L" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Handle Box</p>
+            <h3>프룻핸들박스 L</h3>
+            <p class="card-desc">과일을 가득 채운 라지 핸들박스. 단체 선물에도.</p>
+            <p class="card-price">115,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/cake-01.jpg" width="800" height="1066" alt="프룻 케이크 기본형" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Fruit Cake</p>
+            <h3>프룻 케이크 기본형</h3>
+            <p class="card-desc">케이크처럼 쌓아 올린 과일. 초를 꽂아 생일 자리에.</p>
+            <p class="card-price">88,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/cake-03.jpg" width="800" height="1066" alt="용돈 케이크" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Money Cake</p>
+            <h3>용돈 케이크</h3>
+            <p class="card-desc">과일 사이에 용돈을 접어 넣는 구성. 부모님 생신에.</p>
+            <p class="card-price">99,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/cradle.jpg" width="800" height="1200" alt="요람프룻박스" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Cradle Box</p>
+            <h3>요람프룻박스</h3>
+            <p class="card-desc">요람 모양 바구니에 담은 출산·백일 축하 선물.</p>
+            <p class="card-price">97,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/round.jpg" width="800" height="897" alt="프루티 라운드박스" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Round Box</p>
+            <h3>프루티 라운드박스</h3>
+            <p class="card-desc">둥근 박스에 꽃과 과일을 담은 부담 없는 선물.</p>
+            <p class="card-price">70,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/table.jpg" width="800" height="1067" alt="프루티 차림상 바구니" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Table Basket</p>
+            <h3>프루티 차림상 바구니</h3>
+            <p class="card-desc">제사·차례상에 올리는 차림상 구성.</p>
+            <p class="card-price">90,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basket">
+          <div class="card-media"><img src="assets/images/carrier.jpg" width="800" height="722" alt="프룻 캐리어" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Fruit Carrier</p>
+            <h3>프룻 캐리어</h3>
+            <p class="card-desc">투명 캐리어에 담아 내용이 그대로 보이는 구성.</p>
+            <p class="card-price">60,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <!-- 프리미엄 · 예단 -->
+        <article class="card card-box row-start" data-cat="box">
+          <div class="box-media">
+            <span class="bx-no">01</span>
+            <span class="bx-tag">Signature</span>
+            <div class="bx-mid">
+              <span class="bx-ko">프리미엄 오동나무함</span>
+              <span class="bx-en">Paulownia Box</span>
+            </div>
+            <div class="bx-bot">
+              <span class="bx-size">낮은 오동나무함 · 망고 4입 + 멜론 · 9~12종</span>
+              <span class="bx-price">180,000원</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-box" data-cat="box">
+          <div class="box-media">
+            <span class="bx-no">02</span>
+            <span class="bx-tag">Signature</span>
+            <div class="bx-mid">
+              <span class="bx-ko">송학 2단 자개박스</span>
+              <span class="bx-en">Two-tier Najeon</span>
+            </div>
+            <div class="bx-bot">
+              <span class="bx-size">383 × 277 × 230mm · 2단 구성</span>
+              <span class="bx-price">195,000원</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-box" data-cat="box">
+          <div class="box-media">
+            <span class="bx-no">03</span>
+            <span class="bx-tag">Najeon</span>
+            <div class="bx-mid">
+              <span class="bx-ko">모란자개박스</span>
+              <span class="bx-en">Moran Najeon</span>
+            </div>
+            <div class="bx-bot">
+              <span class="bx-size">483 × 275 × 176mm · 와이드</span>
+              <span class="bx-price">145,000원</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-box" data-cat="box">
+          <div class="box-media">
+            <span class="bx-no">04</span>
+            <span class="bx-tag">Najeon</span>
+            <div class="bx-mid">
+              <span class="bx-ko">자개박스</span>
+              <span class="bx-en">Najeon Box</span>
+            </div>
+            <div class="bx-bot">
+              <span class="bx-size">290 × 287 × 183mm</span>
+              <span class="bx-price">98,000원</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-box" data-cat="box">
+          <div class="box-media">
+            <span class="bx-no">05</span>
+            <span class="bx-tag">Matte Black</span>
+            <div class="bx-mid">
+              <span class="bx-ko">플랩박스 L</span>
+              <span class="bx-en">Flap Box L</span>
+            </div>
+            <div class="bx-bot">
+              <span class="bx-size">460 × 287 × 182mm · 넉넉한 구성</span>
+              <span class="bx-price">130,000원</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-box" data-cat="box">
+          <div class="box-media">
+            <span class="bx-no">06</span>
+            <span class="bx-tag">Matte Black</span>
+            <div class="bx-mid">
+              <span class="bx-ko">플랩박스 M</span>
+              <span class="bx-en">Flap Box M</span>
+            </div>
+            <div class="bx-bot">
+              <span class="bx-size">296 × 270 × 177mm · 가장 많이 선택</span>
+              <span class="bx-price">90,000원</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 기업 · 단체 답례품 -->
+        <article class="card row-start" data-cat="group">
+          <div class="card-media"><img src="assets/images/cupfruit-01.jpg" width="1050" height="1400" alt="컵과일 라지" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Cup Fruit · 14oz</p>
+            <h3>컵과일 라지</h3>
+            <p class="card-desc">행사·간담회 단체 주문. 14oz 기준.</p>
+            <p class="card-price">6,000<span class="won">원</span></p>
+            <p class="card-meta">최소 주문 20개 · 부산 전지역 배송</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="group">
+          <div class="card-media"><img src="assets/images/cupfruit-02.jpg" width="1050" height="1400" alt="컵과일 스몰" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Cup Fruit · 9oz</p>
+            <h3>컵과일 스몰</h3>
+            <p class="card-desc">어린이집·관공서 행사에. 9oz 기준.</p>
+            <p class="card-price">4,500<span class="won">원</span></p>
+            <p class="card-meta">최소 주문 25개 · 부산 전지역 배송</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="group">
+          <div class="card-media"><img src="assets/images/dosirak-01.jpg" width="1050" height="1400" alt="과일 + 쿠키 도시락" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker">Fruit &amp; Cookie</p>
+            <h3>과일 + 쿠키 도시락</h3>
+            <p class="card-desc">제철 과일과 쿠키를 담은 2구 도시락. 승진·시보해제 서포트에.</p>
+            <p class="card-price">7,500<span class="won">원</span></p>
+            <p class="card-meta">최소 주문 15개 · 문구 라벨 무료</p>
+          </div>
+        </article>
+
+        <article class="card card-wide card-corp" data-cat="group" data-only="1">
+          <div>
+            <span class="k">Corporate Order</span>
+            <h3>기업·관공서 단체 주문</h3>
+            <p>
+              행사·간담회·어린이집·관공서 단체 주문을 받습니다.
+              수량과 예산, 전달 날짜를 알려주시면 구성과 라벨 디자인까지 맞춰 제안드립니다.
+            </p>
+          </div>
+          <div>
+            <ul class="corp-list">
+              <li><span class="k2">Payment</span><span>법인카드 · 현금영수증</span></li>
+              <li><span class="k2">Label</span><span>문구 라벨 스티커 무료</span></li>
+              <li><span class="k2">Delivery</span><span>부산 전지역 차량 배송</span></li>
+              <li><span class="k2">Lead time</span><span>최소 3~5일 전 예약</span></li>
+            </ul>
+            <a class="btn btn-light" href="https://link.inpock.co.kr/fruitty_bloom" target="_blank" rel="noopener">단체 주문 문의 <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <!-- 포장 서비스 -->
+        <article class="card card-wide card-wrap" data-cat="wrap">
+          <div>
+            <p class="card-kicker">Wrapping Service</p>
+            <h3>프리미엄 포장 서비스</h3>
+            <p>
+              상품 가격에 포함된 기본 포장 위에, 보자기와 노리개를 더해 완성합니다.
+              겹보자기 매듭은 사장이 직접 잡고, 리본 메시지와 생화 코사지는 무료로 조합해 드립니다.
+            </p>
+            <p class="card-meta" style="margin-top:16px">보자기 · 노리개 · 리본 옵션은 예약 시 선택합니다.</p>
+          </div>
+          <ul class="wrap-rows">
+            <li><span>크리스탈 보자기</span><span class="p">7,000원</span></li>
+            <li><span>홑보자기</span><span class="p">10,000원</span></li>
+            <li><span>겹보자기 + 고급 노리개</span><span class="p">20,000원</span></li>
+            <li><span>수술 노리개</span><span class="p">3,000원</span></li>
+            <li><span>고급 노리개</span><span class="p">7,000원</span></li>
+            <li><span>국화꽃매듭 <span class="note">리본 메시지 · 생화 코사지 각</span></span><span class="p">3,000원</span></li>
+            <li><span>문구 라벨 스티커</span><span class="p free">무료</span></li>
+          </ul>
+        </article>
+
+      </div>
+
+      <div class="menu-foot">
+        <p>
+          표시 가격은 예약 페이지 기준이며, 시즌·구성·수량에 따라 달라질 수 있습니다.
+          생화·보자기·노리개 등 옵션은 예약 시 선택할 수 있습니다.
+        </p>
+        <div class="links">
+          <a href="https://map.naver.com/p/entry/place/1262368932" target="_blank" rel="noopener">예약 페이지에서 보기 ↗</a>
+          <a href="https://blog.naver.com/fruitty_bloom" target="_blank" rel="noopener">전체 라인업 보기 ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BAND ============ -->
+  <section class="band" aria-label="예약 안내">
+    <div class="shell band-inner">
+      <div>
+        <p class="eyebrow on-dark"><span class="no">Reservation</span><span class="line"></span><span>Naver Booking</span></p>
+        <h2>자리와 날짜가 정해졌다면,<br><strong>미리 예약해 주세요</strong></h2>
+        <p>모든 상품은 100% 예약제입니다. 최소 3~5일 전에 예약하시면 원하는 날짜와 시간에 정확히 맞춰 준비합니다.</p>
+      </div>
+      <div class="band-actions">
+        <a class="btn btn-light" href="https://map.naver.com/p/entry/place/1262368932" target="_blank" rel="noopener">네이버 예약 <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-outline-light" href="https://link.inpock.co.kr/fruitty_bloom" target="_blank" rel="noopener">카카오톡 문의 <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLASS ============ -->
+  <section class="section class" id="class">
+    <div class="shell">
+      <div class="class-grid">
+        <figure class="class-photo reveal">
+          <img src="assets/images/bouquet.jpg" width="640" height="853" alt="프루티블름 꽃 브랜드 프루티플라워의 꽃다발" loading="lazy">
+          <figcaption><span>Fruitty Bloom Atelier</span><span>Busan</span></figcaption>
+        </figure>
+        <div class="class-copy reveal">
+          <p class="eyebrow"><span class="no">04</span><span class="line"></span><span>Private Class</span></p>
+          <h2 class="h2">과일 창업 클래스</h2>
+          <p class="class-kicker">1:1 · 소수정예 프라이빗 클래스</p>
+          <p class="class-lead">
+            포장을 주력으로 하는 가게가 어떻게 운영되는지, 매장에서 직접 보여드립니다.
+            과일 고르는 법부터 예단 포장, 단체 주문, 예약제 운영까지
+            실제 매장에서 쓰는 방식 그대로 알려드립니다.
+          </p>
+          <ol class="curriculum">
+            <li>
+              <span class="n">01</span>
+              <h3>당일 경매장 고당도 과일 선별</h3>
+              <p>경매 시장에서 좋은 과일을 고르는 기준과 시즌별 구성 노하우.</p>
+            </li>
+            <li>
+              <span class="n">02</span>
+              <h3>시그니처 포장 기법</h3>
+              <p>보자기 매듭, 플랩박스, 오동나무함 포장을 직접 실습합니다.</p>
+            </li>
+            <li>
+              <span class="n">03</span>
+              <h3>생화 과일바구니 · 케이크 실전</h3>
+              <p>생화 스타일링과 케이크 구성, 단가를 지키는 실전 구성법.</p>
+            </li>
+            <li>
+              <span class="n">04</span>
+              <h3>예약제 매장 운영 · 기업 영업</h3>
+              <p>예약 관리, 단가 설계, 기업·관공서 답례품 수주 노하우.</p>
+            </li>
+          </ol>
+          <div class="class-actions">
+            <a class="btn btn-solid" href="https://link.inpock.co.kr/fruitty_bloom" target="_blank" rel="noopener">창업 클래스 상담 신청 <span class="arrow" aria-hidden="true">→</span></a>
+            <p class="class-note">일정과 비용은 카카오톡 채널로 안내드립니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="section visit" id="visit">
+    <div class="shell">
+      <div class="section-head">
+        <div class="reveal">
+          <p class="eyebrow"><span class="no">05</span><span class="line"></span><span>Visit</span></p>
+          <h2 class="h2">오시는 길</h2>
+        </div>
+        <p class="lead reveal">
+          부전역 7번 출구에서 173m, 도보 2분. 24시간 유·무인 운영으로
+          늦은 시간에도 예약한 상품을 받아 가실 수 있습니다.
+        </p>
+      </div>
+
+      <div class="visit-grid">
+        <div class="visit-card reveal">
+          <span class="k">Fruitty Bloom Atelier</span>
+          <p class="addr">부산광역시 부산진구 중앙대로 821<br>201동 B119호</p>
+          <p class="dir">부전역 7번 출구에서 173m · 도보 약 2분<br>매장 픽업 / 부산 전지역 차량 퀵(착불)</p>
+          <div class="visit-actions">
+            <a class="btn btn-solid" href="https://map.naver.com/p/entry/place/1262368932" target="_blank" rel="noopener">네이버 지도 <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="https://link.inpock.co.kr/fruitty_bloom" target="_blank" rel="noopener">카카오톡 <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <dl class="store reveal">
+          <div>
+            <dt>Hours</dt>
+            <dd>24시간 유·무인 운영
+              <span class="sub">매주 일요일 무인픽업 · 예약은 상시 접수</span>
+            </dd>
+          </div>
+          <div>
+            <dt>Reservation</dt>
+            <dd>100% 예약제 · 최소 3~5일 전 권장
+              <span class="sub">당일·임박 주문은 카카오톡 채널로 먼저 문의해 주세요</span>
+            </dd>
+          </div>
+          <div>
+            <dt>Booking</dt>
+            <dd>매일 10:00 – 19:30 · 30분 단위
+              <span class="sub">하루 20건까지 준비 · 마감이 빠른 날이 있습니다</span>
+            </dd>
+          </div>
+          <div>
+            <dt>Payment</dt>
+            <dd>카드 · 법인카드 · 현금영수증
+              <span class="sub">문구 라벨 스티커 무료</span>
+            </dd>
+          </div>
+          <div>
+            <dt>Menu</dt>
+            <dd><a href="https://map.naver.com/p/entry/place/1262368932" target="_blank" rel="noopener">네이버 플레이스 예약 페이지</a>
+              <span class="sub">실시간 예약 가능 시간 확인</span>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="shell">
+      <div class="channels reveal">
+        <a href="https://www.instagram.com/fruitty_bloom.official/" target="_blank" rel="noopener">
+          <span class="ch-k">Instagram</span>
+          <span class="ch-v">@fruitty_bloom.official<small>매장 · 릴스 · 신상품</small></span>
+        </a>
+        <a href="https://www.instagram.com/fruitty_flower/" target="_blank" rel="noopener">
+          <span class="ch-k">Flower</span>
+          <span class="ch-v">@fruitty_flower<small>꽃 브랜드 · 꽃다발</small></span>
+        </a>
+        <a href="https://blog.naver.com/fruitty_bloom" target="_blank" rel="noopener">
+          <span class="ch-k">Blog</span>
+          <span class="ch-v">네이버 블로그<small>fruitty_bloom · 상품 안내</small></span>
+        </a>
+        <a href="https://map.naver.com/p/entry/place/1262368932" target="_blank" rel="noopener">
+          <span class="ch-k">Place</span>
+          <span class="ch-v">네이버 플레이스<small>예약 · 리뷰 · 오시는 길</small></span>
+        </a>
+      </div>
+
+      <div class="foot-bottom">
+        <div class="foot-brand">
+          <div class="wordmark">FRUITTY BLOOM</div>
+          <p>
+            부산광역시 부산진구 중앙대로 821 201동 B119호<br>
+            부전역 7번 출구 173m · 100% 예약제 · 24시간 유·무인 운영<br>
+            카카오톡 채널 <a href="https://link.inpock.co.kr/fruitty_bloom" target="_blank" rel="noopener" style="border-bottom:1px solid #cdc5b6">link.inpock.co.kr/fruitty_bloom</a>
+          </p>
+        </div>
+        <div class="foot-meta">
+          <span>귀한 자리에 올리는 과일, 포장에서 완성되는 품격</span>
+          <span>상견례 · 예단 · 첫인사 · 기업 답례품</span>
+          <a class="to-top" href="#top">Back to top ↑</a>
+          <span class="copy">© 2026 Fruitty Bloom. All rights reserved.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<aside class="quickbar" aria-label="예약 · 주문 바로가기">
+  <a class="qbtn qbtn-solid" href="https://map.naver.com/p/entry/place/1262368932" target="_blank" rel="noopener">
+    <span class="k">Reservation</span>
+    <span class="v">네이버 예약 <span class="arrow" aria-hidden="true">↗</span></span>
+  </a>
+  <a class="qbtn qbtn-ghost" href="https://link.inpock.co.kr/fruitty_bloom" target="_blank" rel="noopener">
+    <span class="k">KakaoTalk</span>
+    <span class="v"><span class="lbl-m">카톡 주문문의</span><span class="lbl-d">카톡 문의</span> <span class="arrow" aria-hidden="true">↗</span></span>
+  </a>
+</aside>
+
+<script>
+(function () {
+  'use strict';
+
+  var header = document.getElementById('siteHeader');
+  var quickbar = document.querySelector('.quickbar');
+
+  /* header state + bottom action bar */
+  var onScroll = function () {
+    header.classList.toggle('is-stuck', window.scrollY > 24);
+    if (quickbar) {
+      var th = Math.min(window.innerHeight * 0.35, 360);
+      quickbar.classList.toggle('is-on', window.scrollY > th);
+    }
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+
+  /* mobile menu */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mobileMenu');
+  var setMenu = function (open) {
+    menu.hidden = false;
+    menu.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    document.body.style.overflow = open ? 'hidden' : '';
+    document.body.classList.toggle('menu-open', open);
+    if (!open) {
+      window.setTimeout(function () { if (!menu.classList.contains('is-open')) menu.hidden = true; }, 420);
+    }
+  };
+  menu.hidden = true;
+  toggle.addEventListener('click', function () {
+    setMenu(!menu.classList.contains('is-open'));
+  });
+  menu.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      setMenu(false);
+      var f = a.getAttribute('data-tab');
+      if (f) window.setTimeout(function () { setTab(f, true); }, 60);
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu.classList.contains('is-open')) setMenu(false);
+  });
+
+  /* menu tabs */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#menuGrid .card'));
+  var lead = document.getElementById('menuLead');
+  var leads = {
+    all: '모든 상품은 100% 예약제입니다. 과일 구성은 당일 경매 상황에 따라 조금씩 달라집니다.',
+    box: '상견례 · 예단 · 이바지 자리에 올리는 격식 있는 박스 라인입니다. 치수가 큰 순서대로 정리했습니다.',
+    basket: '생화를 함께 담은 바구니와 케이크. 첫인사와 감사, 생일 자리에 어울리는 구성입니다.',
+    group: '기업 · 관공서 · 어린이집 행사용 단체 주문입니다. 법인카드와 현금영수증, 문구 라벨까지 준비합니다.',
+    wrap: '보자기와 노리개, 리본 메시지까지. 상품 위에 포장을 한 겹 더해 완성합니다.'
+  };
+
+  var setTab = function (f, animate) {
+    tabs.forEach(function (t) {
+      t.setAttribute('aria-pressed', t.dataset.filter === f ? 'true' : 'false');
+    });
+    if (lead && leads[f]) lead.textContent = leads[f];
+    cards.forEach(function (card, i) {
+      var only = card.hasAttribute('data-only');
+      var show = (f === 'all') ? !only : card.dataset.cat === f;
+      if (show) {
+        card.classList.remove('is-hidden');
+        if (animate === false) { card.style.opacity = ''; card.style.transform = ''; return; }
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(10px)';
+        window.requestAnimationFrame(function () {
+          window.setTimeout(function () {
+            card.style.transition = 'opacity .5s cubic-bezier(.22,.61,.36,1), transform .5s cubic-bezier(.22,.61,.36,1)';
+            card.style.opacity = '1';
+            card.style.transform = 'none';
+            card.style.transitionDelay = (i % 6) * 28 + 'ms';
+          }, 10);
+        });
+      } else {
+        card.classList.add('is-hidden');
+      }
+    });
+  };
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () { setTab(tab.dataset.filter, true); });
+  });
+
+  /* header nav that lands on a filtered menu */
+  document.querySelectorAll('.nav a[data-tab]').forEach(function (a) {
+    a.addEventListener('click', function () { setTab(a.getAttribute('data-tab'), true); });
+  });
+
+  /* scroll reveal */
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  /* smooth anchor offset for fixed header */
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('href');
+      if (!id || id.length < 2) return;
+      var el = document.querySelector(id);
+      if (!el) return;
+      e.preventDefault();
+      var hh = header ? header.offsetHeight : 0;
+      var y = el.getBoundingClientRect().top + window.scrollY - hh - 8;
+      window.scrollTo({ top: Math.max(y, 0), behavior: 'smooth' });
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Florist",
+  "name": "프루티블름 FRUITTY BLOOM",
+  "description": "오동나무함·자개박스·플랩박스로 완성하는 상견례·예단·이바지 선물. 생화 과일바구니, 기업·단체 답례품, 과일 창업 클래스.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "중앙대로 821 201동 B119호",
+    "addressLocality": "부산광역시 부산진구",
+    "addressCountry": "KR"
+  },
+  "openingHours": "Mo-Su 00:00-24:00",
+  "sameAs": [
+    "https://www.instagram.com/fruitty_bloom.official/",
+    "https://www.instagram.com/fruitty_flower/",
+    "https://blog.naver.com/fruitty_bloom",
+    "https://map.naver.com/p/entry/place/1262368932"
+  ]
+}
+</script>
+</body>
+</html>
