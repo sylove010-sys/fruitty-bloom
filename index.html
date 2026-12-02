@@ -196,6 +196,7 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
   text-shadow:0 1px 16px rgba(0,0,0,.35);
 }
 .hero-kicker::before{content:''; width:36px; height:1px; background:var(--gold); flex:none}
+.kicker-txt{white-space:nowrap}
 .hero-title{
   margin:0; font-size:clamp(30px, 4.4vw, 62px); line-height:1.32;
   letter-spacing:-.05em; font-weight:300;
@@ -530,6 +531,11 @@ html.js .reveal.is-in{opacity:1; transform:none}
   .to-top{align-self:flex-start}
   .store div{grid-template-columns:92px minmax(0,1fr); gap:14px}
 }
+@media (max-width:364px){
+  .hero-kicker{font-size:12.5px; gap:10px}
+  .hero-kicker::before{width:24px}
+  .k-atelier{display:none}
+}
 @media (max-width:640px){
   .grid{grid-template-columns:1fr; gap:38px}
   .btn{height:52px; padding:0 22px; font-size:12.5px}
@@ -638,7 +644,7 @@ html.js .reveal.is-in{opacity:1; transform:none}
     </div>
     <div class="hero-inner">
       <div class="hero-copy">
-        <p class="hero-kicker">Fruitty Bloom · Premium Fruit &amp; Bojagi Atelier</p>
+        <p class="hero-kicker"><span class="kicker-txt">Fruitty Bloom · Premium Fruit &amp; Flower Gift<span class="k-atelier"> Atelier</span></span></p>
         <h1 class="hero-title">귀한 자리에 올리는 과일,<br><strong>포장에서 완성되는 품격</strong></h1>
         <p class="hero-sub">
           사랑과 정성을 담아,<br>
