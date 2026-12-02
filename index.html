@@ -234,10 +234,16 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
 .about{background:var(--paper)}
 .about-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(40px,6vw,110px); align-items:center}
 .about-en{font-family:var(--serif); font-style:italic; font-size:clamp(17px,1.6vw,21px); color:var(--gold); margin:14px 0 0; letter-spacing:.02em}
-.about-body{margin-top:clamp(26px,3vw,40px)}
-.about-body p{margin:0 0 clamp(20px,2vw,26px); color:var(--body); font-size:clamp(15.5px,1.08vw,16.5px); line-height:1.95}
+.about-body{margin-top:clamp(24px,2.8vw,36px)}
+.about-body p{margin:0 0 clamp(15px,1.6vw,20px); color:var(--body); font-size:clamp(15.5px,1.08vw,16.5px); line-height:1.95; letter-spacing:-.005em}
 .about-body p:last-child{margin-bottom:0}
 .about-body b{color:var(--ink); font-weight:500}
+.about-sign{
+  margin:clamp(24px,2.6vw,34px) 0 0; padding-top:clamp(16px,1.7vw,22px);
+  border-top:1px solid var(--line);
+  font-family:var(--serif); font-size:clamp(13.5px,1.12vw,15px); line-height:1.7;
+  letter-spacing:.045em; color:var(--ink);
+}
 .facts{list-style:none; margin:clamp(30px,3.4vw,44px) 0 0; padding:0; border-top:1px solid var(--line)}
 .facts li{display:flex; justify-content:space-between; align-items:baseline; gap:18px; padding:14px 0; border-bottom:1px solid var(--line); font-size:13.5px}
 .facts .k{font-family:var(--serif); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--gray-2)}
@@ -664,20 +670,32 @@ html.js .reveal.is-in{opacity:1; transform:none}
     <div class="shell about-grid">
       <div class="about-copy reveal">
         <p class="eyebrow"><span class="no">01</span><span class="line"></span><span>Brand</span></p>
-        <h2 class="h2">포장이 곧<br>인사입니다</h2>
-        <p class="about-en">The Art of Wrapping</p>
+        <h2 class="h2">좋은 선물에는<br>이유가 있습니다.</h2>
+        <p class="about-en">The Value of Gifting</p>
         <div class="about-body">
           <p>
-            프루티블름은 부산 부전동의 작은 과일 아틀리에입니다.
-            하루 세 번 바뀌는 경매장에서 그날 가장 좋은 과일을 고르고,
-            크리스탈 보자기와 오동나무함, 자개박스에 담아 건넵니다.
+            Fruitty Bloom은 좋은 과일을 선별하고, 정제된 구성과 섬세한 포장으로
+            선물의 품격을 완성합니다.
           </p>
           <p>
-            매듭 하나, 박스의 모서리 하나까지 상대를 향한 예의라고 믿습니다.
-            그래서 저희가 가장 오래 다듬어 온 것은 과일이 아니라 <b>포장</b>입니다.
-            말로 다하지 못한 마음을 대신 전하는 자리에, 프루티블름이 함께하겠습니다.
+            과일 본연의 신선함과 품질을 가장 중요하게 생각하며, 계절과 산지,
+            과일의 특성을 고려해 하나하나 신중하게 선별합니다.
+          </p>
+          <p>
+            여기에 꽃의 자연스러운 아름다움과 조화로운 색감, 소재의 완성도를 더해
+            받는 분에게도 전하는 분에게도 만족스러운 선물을 만듭니다.
+          </p>
+          <p>
+            선물은 무엇을 담느냐만큼 어떻게 전하느냐도 중요합니다.
+            Fruitty Bloom은 작은 디테일 하나까지 세심하게 살피며,
+            선물의 목적과 자리에 어울리는 품격 있는 구성을 제안합니다.
+          </p>
+          <p>
+            소중한 분을 위한 첫인사부터 감사와 축하, 특별한 기념일까지.
+            변함없는 기준과 정성으로 신뢰할 수 있는 선물을 준비하겠습니다.
           </p>
         </div>
+        <p class="about-sign">Fruitty Bloom · 좋은 선물을 위한 변함없는 기준.</p>
         <ul class="facts">
           <li><span class="k">Reservation</span><span class="v">100% 예약제 · 최소 3~5일 전</span></li>
           <li><span class="k">Atelier</span><span class="v">부산 부전동 · 부전역 7번 출구 173m</span></li>
