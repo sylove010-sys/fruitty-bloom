@@ -341,10 +341,9 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
 
 /* premium box cards with photography */
 .card-box .box-photo{position:relative; aspect-ratio:4/5; overflow:hidden; background:var(--warm); border:1px solid #e6e0d4}
-.card-box .box-photo::after{content:''; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.3), rgba(0,0,0,0) 34%); pointer-events:none}
 .card-box .box-photo img{width:100%; height:100%; object-fit:cover; transition:transform 1.1s var(--ease)}
 .card-box:hover .box-photo img{transform:scale(1.035)}
-.box-photo .bx-no{position:absolute; z-index:2; top:18px; left:18px; font-family:var(--serif); font-size:11px; letter-spacing:.2em; color:#fff; text-shadow:0 1px 12px rgba(0,0,0,.75)}
+.box-photo .bx-no{position:absolute; z-index:2; top:16px; left:16px; padding:4px 8px; font-family:var(--serif); font-size:10.5px; letter-spacing:.2em; color:#fff; background:rgba(17,17,17,.48)}
 .box-photo .bx-tag{position:absolute; z-index:2; top:16px; right:16px; background:rgba(255,255,255,.93); color:#4a453d; padding:5px 9px; font-size:8.5px; letter-spacing:.16em; text-transform:uppercase}
 .card-box .box-body{padding-top:18px; display:flex; flex-direction:column; flex:1}
 .card-box .box-body h3{margin:7px 0 0; font-size:15.8px; font-weight:500; letter-spacing:-.03em; line-height:1.5}
