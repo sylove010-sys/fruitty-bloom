@@ -339,6 +339,17 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
 .box-media .bx-size{font-size:10px; letter-spacing:.02em; color:#a29b8d; line-height:1.5}
 .box-media .bx-price{font-size:14px; font-weight:600; letter-spacing:-.01em; color:var(--ink)}
 
+/* premium box cards with photography */
+.card-box .box-photo{position:relative; aspect-ratio:4/5; overflow:hidden; background:var(--warm); border:1px solid #e6e0d4}
+.card-box .box-photo img{width:100%; height:100%; object-fit:cover; transition:transform 1.1s var(--ease)}
+.card-box:hover .box-photo img{transform:scale(1.035)}
+.box-photo .bx-no{position:absolute; z-index:2; top:18px; left:18px; font-family:var(--serif); font-size:11px; letter-spacing:.2em; color:#fff; text-shadow:0 1px 10px rgba(0,0,0,.55)}
+.box-photo .bx-tag{position:absolute; z-index:2; top:16px; right:16px; background:rgba(255,255,255,.93); color:#4a453d; padding:5px 9px; font-size:8.5px; letter-spacing:.16em; text-transform:uppercase}
+.card-box .box-body{padding-top:18px; display:flex; flex-direction:column}
+.card-box .box-body h3{margin:7px 0 0; font-size:15.8px; font-weight:500; letter-spacing:-.03em; line-height:1.5}
+.card-box .box-body .card-desc{font-size:12.8px; line-height:1.78}
+.card-box .box-body .card-price{margin-top:12px}
+
 /* wide cards */
 .card-wide{grid-column:1 / -1; background:#fff; border:1px solid var(--line); display:grid; gap:clamp(22px,4vw,60px); padding:clamp(24px,3vw,44px)}
 .card-wrap{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); align-items:start}
@@ -352,6 +363,18 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
 }
 .wrap-rows .p{font-size:14px; font-weight:500; white-space:nowrap; letter-spacing:-.01em}
 .wrap-rows .note{color:var(--gray-2); font-size:11.5px; margin-left:6px}
+.wrap-gallery{
+  grid-column:1 / -1; display:grid; grid-template-columns:repeat(4, minmax(0,1fr));
+  gap:clamp(10px,1.4vw,18px); margin-top:clamp(20px,2.6vw,32px);
+  padding-top:clamp(18px,2.4vw,28px); border-top:1px solid var(--line);
+}
+.wrap-gallery figure{margin:0}
+.wrap-gallery .ph{display:block; aspect-ratio:1/1; overflow:hidden; background:var(--warm)}
+.wrap-gallery img{width:100%; height:100%; object-fit:cover; transition:transform 1.1s var(--ease)}
+.wrap-gallery figure:hover img{transform:scale(1.04)}
+.wrap-gallery figcaption{margin-top:9px; font-size:12px; line-height:1.55; color:var(--gray)}
+.wrap-gallery figcaption b{display:block; font-weight:500; color:var(--ink); font-size:12.5px; letter-spacing:-.02em}
+.wrap-gallery figcaption span{color:var(--gray-2); font-size:11.5px}
 .wrap-rows .free{color:var(--gold); font-weight:500}
 
 /* corporate note card */
@@ -558,11 +581,9 @@ html.js .reveal.is-in{opacity:1; transform:none}
   .channels a + a{border-left:0; padding-left:4px}
   .channels a{padding:18px 4px}
   .menu-foot{flex-direction:column}
-  .card-box .box-media{aspect-ratio:1/1; padding:36px 20px}
-  .box-media .bx-no{top:22px; left:24px}
-  .box-media .bx-tag{top:23px; right:24px}
-  .box-media .bx-bot{left:24px; right:24px; bottom:22px}
-  .box-media .bx-en{font-size:14px}
+  .box-photo .bx-no{top:14px; left:14px}
+  .box-photo .bx-tag{top:12px; right:12px}
+  .wrap-gallery{grid-template-columns:repeat(2, minmax(0,1fr))}
   .class-actions .btn{width:100%; min-width:0}
   .visit-card .btn{flex:1 1 auto}
 }
@@ -784,8 +805,8 @@ html.js .reveal.is-in{opacity:1; transform:none}
       </div>
 
       <div class="tabs" role="group" aria-label="메뉴 카테고리">
-        <button class="tab" aria-pressed="true" data-filter="all">전체 <span class="cnt">23</span></button>
-        <button class="tab" aria-pressed="false" data-filter="box">프리미엄·예단 <span class="cnt">6</span></button>
+        <button class="tab" aria-pressed="true" data-filter="all">전체 <span class="cnt">24</span></button>
+        <button class="tab" aria-pressed="false" data-filter="box">프리미엄·예단 <span class="cnt">7</span></button>
         <button class="tab" aria-pressed="false" data-filter="basket">생화 바구니·케이크 <span class="cnt">13</span></button>
         <button class="tab" aria-pressed="false" data-filter="group">기업·단체 답례품 <span class="cnt">3</span></button>
         <button class="tab" aria-pressed="false" data-filter="wrap">포장 서비스 <span class="cnt">1</span></button>
@@ -926,92 +947,100 @@ html.js .reveal.is-in{opacity:1; transform:none}
 
         <!-- 프리미엄 · 예단 -->
         <article class="card card-box row-start" data-cat="box">
-          <div class="box-media">
+          <div class="box-photo">
             <span class="bx-no">01</span>
             <span class="bx-tag">Signature</span>
-            <div class="bx-mid">
-              <span class="bx-ko">프리미엄 오동나무함</span>
-              <span class="bx-en">Paulownia Box</span>
-            </div>
-            <div class="bx-bot">
-              <span class="bx-size">낮은 오동나무함 · 망고 4입 + 멜론 · 9~12종</span>
-              <span class="bx-price">150,000~180,000원</span>
-            </div>
+            <img src="assets/images/box-odong-mixed.jpg" width="720" height="900" alt="[혼합형] 프리미엄 낮은 오동나무박스 — 제철 과일과 생화를 담은 오픈형" loading="lazy" decoding="async">
+          </div>
+          <div class="box-body">
+            <p class="card-kicker">Paulownia Box · Mixed</p>
+            <h3>[혼합형] 프리미엄 낮은 오동나무박스</h3>
+            <p class="card-desc">깊이가 낮은 오픈형 · 망고류 4 + 메론 포함 9~12종류 내외 제철 과일 · 생화 장식 · 크리스탈 보자기 · 부직포가방</p>
+            <p class="card-price">180,000<span class="won">원</span></p>
           </div>
         </article>
 
         <article class="card card-box" data-cat="box">
-          <div class="box-media">
+          <div class="box-photo">
             <span class="bx-no">02</span>
-            <span class="bx-tag">Signature</span>
-            <div class="bx-mid">
-              <span class="bx-ko">송학 2단 자개박스</span>
-              <span class="bx-en">Two-tier Najeon</span>
-            </div>
-            <div class="bx-bot">
-              <span class="bx-size">383 × 277 × 230mm · 2단 구성</span>
-              <span class="bx-price">195,000원</span>
-            </div>
+            <span class="bx-tag">Mango</span>
+            <img src="assets/images/box-odong-mango.jpg" width="720" height="900" alt="[망고단일구성] 프리미엄 낮은 오동나무박스 — 겹보자기로 마무리한 모습" loading="lazy" decoding="async">
+          </div>
+          <div class="box-body">
+            <p class="card-kicker">Paulownia Box · Mango</p>
+            <h3>[망고단일구성] 프리미엄 낮은 오동나무박스</h3>
+            <p class="card-desc">망고류 · 생화 장식 · 겹보자기 · 부직포가방</p>
+            <p class="card-price">180,000<span class="won">원</span></p>
           </div>
         </article>
 
         <article class="card card-box" data-cat="box">
-          <div class="box-media">
+          <div class="box-photo">
             <span class="bx-no">03</span>
-            <span class="bx-tag">Najeon</span>
-            <div class="bx-mid">
-              <span class="bx-ko">모란자개박스</span>
-              <span class="bx-en">Moran Najeon</span>
-            </div>
-            <div class="bx-bot">
-              <span class="bx-size">483 × 275 × 176mm · 와이드</span>
-              <span class="bx-price">145,000원</span>
-            </div>
+            <span class="bx-tag">Signature</span>
+            <img src="assets/images/box-songhak-2tier.jpg" width="720" height="900" alt="송학 2단 자개박스 — 두 단에 과일과 생화를 담은 구성" loading="lazy" decoding="async">
+          </div>
+          <div class="box-body">
+            <p class="card-kicker">Two-tier Najeon</p>
+            <h3>송학 2단 자개박스</h3>
+            <p class="card-desc">383 × 277 × 230mm · 망고류 4 + 혼합 제철과일 5~7종류 · 생화 장식 · 부직포가방</p>
+            <p class="card-price">190,000<span class="won">원</span></p>
           </div>
         </article>
 
         <article class="card card-box" data-cat="box">
-          <div class="box-media">
+          <div class="box-photo">
             <span class="bx-no">04</span>
             <span class="bx-tag">Najeon</span>
-            <div class="bx-mid">
-              <span class="bx-ko">자개박스</span>
-              <span class="bx-en">Najeon Box</span>
-            </div>
-            <div class="bx-bot">
-              <span class="bx-size">290 × 287 × 183mm</span>
-              <span class="bx-price">98,000원</span>
-            </div>
+            <img src="assets/images/box-moran.jpg" width="720" height="900" alt="모란자개박스 — 모란 문양이 새겨진 와이드 자개박스" loading="lazy" decoding="async">
+          </div>
+          <div class="box-body">
+            <p class="card-kicker">Moran Najeon</p>
+            <h3>모란자개박스</h3>
+            <p class="card-desc">483 × 275 × 176mm · 망고류 3 + 혼합 제철과일 6~8종류 · 생화 장식 · 부직포가방</p>
+            <p class="card-price">145,000<span class="won">원</span></p>
           </div>
         </article>
 
         <article class="card card-box" data-cat="box">
-          <div class="box-media">
+          <div class="box-photo">
             <span class="bx-no">05</span>
-            <span class="bx-tag">Matte Black</span>
-            <div class="bx-mid">
-              <span class="bx-ko">플랩박스 L</span>
-              <span class="bx-en">Flap Box L</span>
-            </div>
-            <div class="bx-bot">
-              <span class="bx-size">460 × 287 × 182mm · 넉넉한 구성</span>
-              <span class="bx-price">130,000원</span>
-            </div>
+            <span class="bx-tag">Najeon</span>
+            <img src="assets/images/box-jagae.jpg" width="720" height="900" alt="자개박스 — 자개 문양 뚜껑을 세우고 과일과 생화를 담은 구성" loading="lazy" decoding="async">
+          </div>
+          <div class="box-body">
+            <p class="card-kicker">Najeon Box</p>
+            <h3>자개박스</h3>
+            <p class="card-desc">290 × 287 × 183mm · 망고류 + 혼합 제철과일 6~8종류 · 생화 장식 · 종이가방</p>
+            <p class="card-price">95,000<span class="won">원</span></p>
           </div>
         </article>
 
         <article class="card card-box" data-cat="box">
-          <div class="box-media">
+          <div class="box-photo">
             <span class="bx-no">06</span>
             <span class="bx-tag">Matte Black</span>
-            <div class="bx-mid">
-              <span class="bx-ko">플랩박스 M</span>
-              <span class="bx-en">Flap Box M</span>
-            </div>
-            <div class="bx-bot">
-              <span class="bx-size">296 × 270 × 177mm · 가장 많이 선택</span>
-              <span class="bx-price">90,000원</span>
-            </div>
+            <img src="assets/images/box-flap-l.jpg" width="720" height="900" alt="플랩박스 L — 내부 커버를 세우고 과일과 생화를 담은 모습" loading="lazy" decoding="async">
+          </div>
+          <div class="box-body">
+            <p class="card-kicker">Flap Box L</p>
+            <h3>플랩박스 L</h3>
+            <p class="card-desc">460 × 287 × 182mm · 망고류 + 혼합 제철과일 6~8종류 · 생화 장식 · 부직포가방 · 크리스탈 보자기·리본 문구 추가</p>
+            <p class="card-price">130,000<span class="won">원</span></p>
+          </div>
+        </article>
+
+        <article class="card card-box" data-cat="box">
+          <div class="box-photo">
+            <span class="bx-no">07</span>
+            <span class="bx-tag">Matte Black</span>
+            <img src="assets/images/box-flap-m.jpg" width="720" height="900" alt="플랩박스 M — 블랙 박스에 과일과 생화를 담은 구성" loading="lazy" decoding="async">
+          </div>
+          <div class="box-body">
+            <p class="card-kicker">Flap Box M</p>
+            <h3>플랩박스 M</h3>
+            <p class="card-desc">296 × 270 × 177mm · 망고류 + 혼합 제철과일 5~7종류 · 생화 장식 · 종이가방</p>
+            <p class="card-price">90,000<span class="won">원</span></p>
           </div>
         </article>
 
@@ -1076,19 +1105,40 @@ html.js .reveal.is-in{opacity:1; transform:none}
             <h3>프리미엄 포장 서비스</h3>
             <p>
               상품 가격에 포함된 기본 포장 위에, 보자기와 노리개를 더해 완성합니다.
-              겹보자기 매듭은 사장이 직접 잡고, 리본 메시지와 생화 코사지는 무료로 조합해 드립니다.
+              겹보자기 매듭은 사장이 직접 잡고, 리본 메시지와 생화 코사지로 마지막 정성을 더합니다.
+              자리의 격식과 취향에 맞춰 가장 어울리는 조합으로 추천해 드립니다.
             </p>
-            <p class="card-meta" style="margin-top:16px">보자기 · 노리개 · 리본 옵션은 예약 시 선택합니다.</p>
+            <p class="card-meta" style="margin-top:16px">보자기 · 노리개 · 리본 옵션은 예약 시 선택합니다. 겹보자기 + 고급 노리개를 선택하시면 고급 노리개가 기본 포함됩니다.</p>
           </div>
           <ul class="wrap-rows">
-            <li><span>크리스탈 보자기</span><span class="p">7,000원</span></li>
-            <li><span>홑보자기</span><span class="p">10,000원</span></li>
-            <li><span>겹보자기 + 고급 노리개</span><span class="p">20,000원</span></li>
+            <li><span>크리스탈 보자기 <span class="note">속이 은은하게 비치는 소재</span></span><span class="p">7,000원</span></li>
+            <li><span>홑보자기 <span class="note">한 겹 원단으로 단정하게</span></span><span class="p">10,000원</span></li>
+            <li><span>겹보자기 + 고급 노리개 <span class="note">상견례 · 예단에서 가장 많이 선택</span></span><span class="p">20,000원</span></li>
             <li><span>수술 노리개</span><span class="p">3,000원</span></li>
             <li><span>고급 노리개</span><span class="p">7,000원</span></li>
-            <li><span>국화꽃매듭 <span class="note">리본 메시지 · 생화 코사지 각</span></span><span class="p">3,000원</span></li>
+            <li><span>국화꽃매듭 <span class="note">동글동글한 꽃잎 모양</span></span><span class="p">+3,000원</span></li>
+            <li><span>리본 메시지</span><span class="p">+3,000원</span></li>
+            <li><span>생화 코사지</span><span class="p">+3,000원</span></li>
             <li><span>문구 라벨 스티커</span><span class="p free">무료</span></li>
           </ul>
+          <div class="wrap-gallery">
+            <figure>
+              <span class="ph"><img src="assets/images/wrap-crystal.jpg" width="600" height="600" alt="크리스탈 보자기 — 속이 비치는 소재에 리본 매듭" loading="lazy" decoding="async"></span>
+              <figcaption><b>크리스탈 보자기</b><span>7,000원</span></figcaption>
+            </figure>
+            <figure>
+              <span class="ph"><img src="assets/images/wrap-holbojagi.jpg" width="600" height="600" alt="홑보자기 — 한 겹 원단에 수술 노리개" loading="lazy" decoding="async"></span>
+              <figcaption><b>홑보자기</b><span>10,000원</span></figcaption>
+            </figure>
+            <figure>
+              <span class="ph"><img src="assets/images/wrap-double.jpg" width="600" height="600" alt="겹보자기 + 고급 노리개 — 두 색을 겹쳐 잡은 매듭" loading="lazy" decoding="async"></span>
+              <figcaption><b>겹보자기 + 고급 노리개</b><span>20,000원</span></figcaption>
+            </figure>
+            <figure>
+              <span class="ph"><img src="assets/images/wrap-norigae.jpg" width="600" height="600" alt="노리개 옵션 — 수술 노리개와 고급 노리개" loading="lazy" decoding="async"></span>
+              <figcaption><b>노리개</b><span>수술 3,000원 · 고급 7,000원</span></figcaption>
+            </figure>
+          </div>
         </article>
 
       </div>
@@ -1097,6 +1147,7 @@ html.js .reveal.is-in{opacity:1; transform:none}
         <p>
           표시 가격은 예약 페이지 기준이며, 시즌·구성·수량에 따라 달라질 수 있습니다.
           생화·보자기·노리개 등 옵션은 예약 시 선택할 수 있습니다.
+          호접란 화이트는 실크플라워이며, 생화 장식 요청 시 다른 생화로 대체됩니다.
         </p>
         <div class="links">
           <a href="https://m.booking.naver.com/booking/6/bizes/1196495" target="_blank" rel="noopener">예약 페이지에서 보기 ↗</a>
@@ -1338,7 +1389,7 @@ html.js .reveal.is-in{opacity:1; transform:none}
   var lead = document.getElementById('menuLead');
   var leads = {
     all: '모든 상품은 100% 예약제입니다. 과일 구성은 당일 경매 상황에 따라 조금씩 달라집니다.',
-    box: '상견례 · 예단 · 이바지 자리에 올리는 격식 있는 박스 라인입니다. 치수가 큰 순서대로 정리했습니다.',
+    box: '상견례 · 예단 · 이바지 자리에 올리는 격식 있는 박스 라인입니다. 오동나무함 · 자개박스 · 플랩박스 순으로 정리했습니다.',
     basket: '생화를 함께 담은 바구니와 케이크. 첫인사와 감사, 생일 자리에 어울리는 구성입니다.',
     group: '기업 · 관공서 · 어린이집 행사용 단체 주문입니다. 법인카드와 현금영수증, 문구 라벨까지 준비합니다.',
     wrap: '보자기와 노리개, 리본 메시지까지. 상품 위에 포장을 한 겹 더해 완성합니다.'
