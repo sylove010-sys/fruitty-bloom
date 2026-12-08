@@ -123,8 +123,10 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
   border-bottom:1px solid var(--line);
   height:72px;
 }
-.brand{display:flex; flex-direction:column; line-height:1; margin-right:auto; color:var(--fg); transition:color .4s var(--ease)}
-.brand .wordmark{font-size:13.5px; font-weight:600; letter-spacing:.36em; white-space:nowrap}
+.brand{display:flex; flex-direction:column; justify-content:center; gap:6px; line-height:1; margin-right:auto; color:var(--fg); transition:color .4s var(--ease)}
+.brand .wordmark-kr{font-size:14px; font-weight:500; letter-spacing:.2em; white-space:nowrap}
+.brand .wordmark-en{font-size:8px; font-weight:600; letter-spacing:.32em; opacity:.62; white-space:nowrap; transition:opacity .4s var(--ease)}
+.brand:hover .wordmark-en{opacity:.9}
 .nav{display:flex; align-items:center; gap:clamp(13px,1.7vw,28px)}
 .nav a{
   position:relative; font-size:12px; letter-spacing:-0.015em; color:var(--fg-dim);
@@ -197,6 +199,9 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
 }
 .hero-kicker::before{content:''; width:36px; height:1px; background:var(--gold); flex:none}
 .kicker-txt{white-space:nowrap}
+.hero-kicker .kicker-kr{font-family:var(--sans); font-style:normal; font-weight:500; letter-spacing:.18em; font-size:.94em; color:rgba(255,255,255,.97)}
+.hero-kicker .kicker-sep{margin:0 .5em; font-style:normal; color:var(--gold); opacity:.95}
+.hero-kicker .kicker-en{color:rgba(255,255,255,.8)}
 .hero-title{
   margin:0; font-size:clamp(30px, 4.4vw, 62px); line-height:1.32;
   letter-spacing:-.05em; font-weight:300;
@@ -621,7 +626,8 @@ html.js .reveal.is-in{opacity:1; transform:none}
 
 <header class="site-header" id="siteHeader">
   <a class="brand" href="#top" aria-label="프루티블름 홈">
-    <span class="wordmark">FRUITTY BLOOM</span>
+    <span class="wordmark-kr">프루티블름</span>
+    <span class="wordmark-en">FRUITTY BLOOM</span>
   </a>
   <nav class="nav" aria-label="주요 메뉴">
     <a href="#about">브랜드 소개</a>
@@ -665,7 +671,7 @@ html.js .reveal.is-in{opacity:1; transform:none}
     </div>
     <div class="hero-inner">
       <div class="hero-copy">
-        <p class="hero-kicker"><span class="kicker-txt">Fruitty Bloom · Premium Fruit &amp; Flower Gift</span></p>
+        <p class="hero-kicker"><span class="kicker-txt"><span class="kicker-kr">프루티블름</span><span class="kicker-sep">·</span><span class="kicker-en">Premium Fruit &amp; Flower Gift</span></span></p>
         <h1 class="hero-title">귀한 자리에 올리는 과일,<br><strong>포장에서 완성되는 품격</strong></h1>
         <p class="hero-sub">
           사랑과 정성을 담아,<br>
